@@ -249,3 +249,7 @@ gh api repos/aevov/cr8OS-complete-quantum/contents/aevov-network/lbm.html?ref=ma
 *Sibling hubs in the same form:* [`aevov/alexandria-hub`](https://github.com/aevov/alexandria-hub) ·
 [`aevov/quantum-web-standards`](https://github.com/aevov/quantum-web-standards) ·
 [`aevov/afolabi-unified-framework`](https://github.com/aevov/afolabi-unified-framework).
+
+*Same content on the Hugging Face surfaces,* where the diagrams above appear as the PNGs in `figures/`
+because the Hub does not render mermaid: the [`aevov` dataset card](https://huggingface.co/datasets/wpwakanda/aevov)
+and the [`aevov-site` Space](https://wpwakanda-aevov-site.static.hf.space/).
