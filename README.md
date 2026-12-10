@@ -188,11 +188,25 @@ gantt
     170B cryptographic anchor  :done, s1, 2025-08-01, 1d
     section Sentience (verifiable)
     Sentience Physics DOI      :active, s2, 2026-03-25, 1d
+    section Third-party record
+    Medium: mesh and verified compute :done, m1, 2024-10-08, 3d
+    Medium: LBM vocabulary appears    :active, m2, 2026-05-31, 1d
 ```
 
 The gap is the reason both tracks are shown. Quantum Mirror Theory was ready in October 2023 and is
 dated 28 January 2026 by every external instrument: the repository was created at 22:15 UTC that day and
 the DOI was issued the same day. A deposit date is a deposit date.
+
+One track does not depend on the estate's own records. The Medium archive at
+[`medium.com/@wpwakanda`](https://medium.com/@wpwakanda) published six items on 8 and 10 October 2024, each
+carrying a host-asserted timestamp: the web as a computational mesh, capability produced by the network
+rather than one operator, and verifiable computation by zero-knowledge proof, SNARK, secure multi-party
+computation and threshold cryptography. That is third-party-verifiable evidence of the architecture's
+intent, and
+[paper 05](delineations/05-october-2024-public-intent-record.md) maps each statement to the estate element
+it anticipates. The same read bounds it: none of the six 2024 items contains `Large Brain`, `LBM`,
+`Kuramoto`, `resonance`, `lattice`, `mirror` or `quantum` — those appear in the 2026 items on the same
+account. October 2024 dates the mesh and the cryptography, not the condition set.
 
 ---
 
@@ -206,6 +220,7 @@ the DOI was issued the same day. A deposit date is a deposit date.
 | [02 — LBM qualification conditions](delineations/02-lbm-qualification-conditions.md) | The full condition set, each condition's test, and what fails it. |
 | [03 — EEG-derived systems and the Large Brain Model label](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md) | Why a model trained on physiological signal is not an LBM, assessed against Dcode.AI's own published description. |
 | [04 — The quantum, resonance and sentience continuum](delineations/04-quantum-resonance-sentience-continuum.md) | Which theory supplies which condition, and the priority dating for each stage. |
+| [05 — The October 2024 public intent record](delineations/05-october-2024-public-intent-record.md) | What the Medium archive stated publicly in October 2024, what that date can be cited for, and what it cannot. |
 
 ---
 
