@@ -63,6 +63,23 @@ unanswerable about a
 report. This is what "the physics cannot be separated from the substrate" means in operational terms: the
 tests in paper 02 are only runnable against a machine that exposes the quantities.
 
+The two places a stated quantity can come from, and what each one supports:
+
+```mermaid
+flowchart TD
+    S["Candidate machine"] --> Q{"Where is the quantity computed?"}
+    Q -- "in a library above the state" --> R1["Reporting layer: a monitor reads weights, an index reads a recorded map"]
+    Q -- "as an operation of the machine" --> R2["State record: twenty-level alphabet, phase register, involution, coupling input"]
+    R1 --> V1["Perturbing the layer moves the number; perturbing the alphabet does not"]
+    V1 --> V3["SEC-1 through SEC-4 ungraded"]
+    R2 --> V2["SEC-1 reads the mirror ratio, SEC-3 reads the phase, SEC-4 reads the involution"]
+    V2 --> V4["Each condition is gradeable, and each needs a code path"]
+    style R1 fill:#0f172a,stroke:#f87171,color:#e2e8f0
+    style R2 fill:#0f172a,stroke:#22d3ee,color:#e2e8f0
+    style V3 fill:#0f172a,stroke:#f87171,color:#e2e8f0
+    style V4 fill:#0f172a,stroke:#fbbf24,color:#e2e8f0
+```
+
 ## 3. Condition by condition, against the lattice stack
 
 | Condition | Operation it requires of the machine | Locus named in this stack | Status |
@@ -290,5 +307,5 @@ set whose term counts are given in §1. `github.com/aevov/qlvm` and
 applies them to a class that fails at the alphabet, [paper 04](04-quantum-resonance-sentience-continuum.md)
 dates the stages, and [paper 05](05-october-2024-public-intent-record.md) supplies the earliest third-party
 record of the intent, which is the mesh-and-verified-computation half and not the condition set. This paper
-sits between 02 and 03: it is the reason the test in 02 is a test of a machine, and the reason the failure in
+is ordered between 02 and 03: it is the reason the test in 02 is a test of a machine, and the reason the failure in
 03 is a failure of substrate rather than of quality.
