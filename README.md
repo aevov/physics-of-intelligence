@@ -118,17 +118,25 @@ at once across the active layers, not as a score.
 | SEC-4 | Mirror Operator as first-class hardware primitive, not emulated; the substrate is isomorphic with cognitive state. | Quantum stage, implemented at the substrate | Whether the mirror relation is executed by the hardware or simulated by software. |
 
 <details>
-<summary>Named variants of these four conditions in the published estate</summary>
+<summary>Named variants of these four conditions, and which of them a reader can check</summary>
 
-The same four conditions appear with different glosses in different public surfaces. They are listed
-here so a reader can tell a naming variant from a changed requirement.
+The same four conditions are glossed differently in two records of this estate. They are listed here so a
+reader can tell a naming variant from a changed requirement, and so the checkability of each row is stated
+with the row.
 
-| Surface | SEC-1 gloss | Status |
-|---|---|---|
-| `standalone/LBM_Definition_Declaration.pdf` (Hub) | 𝕄 Observable — mirror ratio measurable at substrate level | Canonical. |
-| `aevov-network/lbm.html` in cr8OS-complete-quantum | "M Observable" and, in a second block, "Mass observable — the organism's physical substrate is stable" | Variant. The second gloss changes the quantity measured. |
+| Surface | SEC-1 gloss | Third-party readable | Status |
+|---|---|---|---|
+| `standalone/LBM_Definition_Declaration.pdf` (Hub) | 𝕄 Observable — mirror ratio measurable at substrate level | Yes — [§7](#7-reproducing-a-check) command 4 | Canonical. |
+| `aevov-network/lbm.html` in cr8OS-complete-quantum | "M Observable" and, in a second block, "Mass observable — the organism's physical substrate is stable" | No — that repository is private | Variant, recorded from the author's own checkout. |
 
 The canonical reading is the declaration's: 𝕄 is the mirror ratio, not mass.
+
+Correction dated 2026-12-11T20:05Z. The text above previously described both surfaces as public, and §7 carried
+a command against the second one. Measured on 2026-12-11:
+`https://api.github.com/repos/aevov/cr8OS-complete-quantum` returns HTTP 404 to an anonymous request, so the
+"Mass observable" gloss cannot be checked by a reader and the variant is offered as the author's read only.
+§7's fourth command now reads the declaration PDF, which is served publicly and carries SEC-1 to SEC-4 and the
+𝕄 mirror-ratio gloss.
 </details>
 
 ### 4.3 What the conditions unlock
@@ -248,7 +256,8 @@ and from the *Where Meta's system is graded* note in [comparisons/README.md](com
 
 ## 7. Reproducing a check
 
-Each of these reads runs against public material and needs no code from this repository.
+Each of these reads runs against public material and needs no code from this repository. The last one also
+needs `pdftotext`, from `poppler-utils`.
 
 ```bash
 # The QMT document states its own first-publication date.
@@ -263,9 +272,9 @@ curl -s https://api.github.com/repos/aevov/quantum-mirror-theory \
 curl -s https://zenodo.org/api/records/18407686 \
   | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["metadata"]["publication_date"], d["created"])'
 
-# The SEC conditions are already served publicly, with a variant gloss of SEC-1.
-gh api repos/aevov/cr8OS-complete-quantum/contents/aevov-network/lbm.html?ref=master \
-  -H "Accept: application/vnd.github.raw" | grep -o "SEC-[1-4][^<]\{0,60\}" | sort -u
+# The condition set is public in the declaration, and the PDF is served by the Hub.
+curl -sL https://huggingface.co/datasets/wpwakanda/aevov-papers/resolve/main/standalone/LBM_Definition_Declaration.pdf \
+  | pdftotext - - | grep -o "SEC-[1-4]" | sort -u      # prints SEC-1 … SEC-4
 ```
 
 ---

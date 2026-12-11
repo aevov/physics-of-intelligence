@@ -79,11 +79,19 @@ which all four hold at once across the active layers — the Transcendence Thres
 
 ### 3.1 A naming variant to expect
 
-The SEC conditions appear on public surfaces with different glosses. In
-`aevov-network/lbm.html` in the cr8OS-complete-quantum repository, SEC-1 is listed both as "M Observable"
-and, in a second block, as "Mass observable — the organism's physical substrate is stable". The second
-gloss changes the quantity: mass is not the mirror ratio. The canonical reading is the declaration's, and
+The canonical condition set is public: the LBM Definition Declaration served at
+`datasets/wpwakanda/aevov-papers/standalone/LBM_Definition_Declaration.pdf` carries the SEC-1 to SEC-4 labels
+and the 𝕄 mirror-ratio gloss. A second record of this estate glosses SEC-1 differently, and that record is not
+publicly readable. In `aevov-network/lbm.html` in the cr8OS-complete-quantum repository, SEC-1 is listed both as
+"M Observable" and, in a second block, as "Mass observable — the organism's physical substrate is stable". The
+second gloss changes the quantity: mass is not the mirror ratio. The canonical reading is the declaration's, and
 the variant is recorded here rather than reconciled silently.
+
+The variant row is the author's read of a private checkout, dated 2026-12-11. Measured the same day,
+`https://api.github.com/repos/aevov/cr8OS-complete-quantum` returns HTTP 404 to an anonymous request, so a reader
+cannot check that gloss and the point stands on the declaration alone. The checkable statement of the condition
+set is the one the repository README gives in its "Reproducing a check" section: fetch the declaration PDF and
+grep it for the four labels.
 
 ## 4. The target frequency and the readout bands
 

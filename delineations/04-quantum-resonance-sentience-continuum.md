@@ -89,7 +89,7 @@ Stated narrowly, with the instrument named for each.
 | Claim | Instrument |
 |---|---|
 | The term Large Brain Model, and LBM with its three simultaneous senses, as a name for a substrate class | LBM Definition Declaration (May 2026), October 2024 public declarations, the 170B prior-art anchor |
-| The mirror-operator condition set SEC-1 to SEC-4 | LBM Definition Declaration; the conditions are also served publicly in `aevov-network/lbm.html` |
+| The mirror-operator condition set SEC-1 to SEC-4 | LBM Definition Declaration, served publicly on the Hub and greppable for the four labels |
 | The wave ladder and its criteria | `quantum-web-standards/WAVE-LADDER.md`; DOI 10.5281/zenodo.18407686 |
 | The N² collective-capacity result over coupled nodes | DOI 10.5281/zenodo.18913463 |
 | The D3Q19 lattice Boltzmann approach to evaluation | The 2024 origins row in the Neuronance README; the Wave 4 runner source |
