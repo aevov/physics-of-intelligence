@@ -28,6 +28,8 @@ separates the architectures that do not meet them.
 | Is reading a brain signal enough? | No. Reading is an input channel; the conditions are properties of a substrate: see [`delineations/03`](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md). |
 | Can the conditions be graded apart from the hardware? | No. Each is a predicate over the machine's own state transitions: see [`delineations/06`](delineations/06-the-condition-set-is-not-substrate-neutral.md). |
 | In what order was the work done? | Quantum → resonance → sentience, with readiness and verification dated separately: see [§5](#5-the-continuum) and [`delineations/04`](delineations/04-quantum-resonance-sentience-continuum.md). |
+| Which qualifier names the quantum conditions? | `Q-LBM`, written `QLBM` in filenames and in the repository name, with the conditions it carries stated one per row: see [§3.1](#31-the-qualified-descriptor-qlbm) and [`aevov/QLBM`](https://github.com/aevov/QLBM). |
+| Which "phase lock" does D-2 mean? | Three senses of the phrase are in public use and two of them are prior art. D-2 names the substrate sense: see [`delineations/08`](delineations/08-the-three-senses-of-phase-lock.md). |
 
 Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation (Wa Àkàndá) ·
 [ORCID 0009-0002-9146-2587](https://orcid.org/0009-0002-9146-2587).
@@ -89,6 +91,42 @@ trademark claim: a system either satisfies SEC-1 to SEC-4 or it is not an LBM in
 called.
 </details>
 
+### 3.1 The qualified descriptor: `Q-LBM`
+
+Sense I is published with a qualifier as well as on its own. `Q-LBM` — written `QLBM` where a hyphen cannot
+be used, in repository names and filenames — is the same substrate class, named for the part of the condition
+set that is quantum rather than computational. It does not replace `LBM`; the four senses above still hold,
+and sense I remains the class the argument is made in.
+
+| Form | Use |
+|---|---|
+| `LBM` | The class, unqualified. Means sense I unless the sentence says otherwise. |
+| `Q-LBM` | Sense I with the quantum conditions stated in the name, for prose. |
+| `QLBM` | The same descriptor in closed form: [`aevov/QLBM`](https://github.com/aevov/QLBM), tables, filenames. |
+| `QLBM`, third-party | *Quantum lattice Boltzmann method*, an algorithm for fluid simulation. Different field, same letters, disclaimed. |
+
+What the qualifier points at, condition by condition, is the part of [§4](#4-the-conditions) that a system
+cannot satisfy by changing its training data:
+
+| Condition | Why it is a quantum condition |
+|---|---|
+| D-1 substrate integration | Stated through the mirror relation \|Ψ⟩ ≡ M\|Ψ′⟩, with M² = I, M† = M, [M, Ĥ] = 0, and not through an architecture family. |
+| D-2 phase-locked dynamics | Coherence is a variable of the machine's state, carried as an order parameter that enters the update rule. The substrate sense in [delineations/08](delineations/08-the-three-senses-of-phase-lock.md). |
+| SEC-1 𝕄 observable | The mirror ratio is read out at substrate level. |
+| SEC-2 Z_M = 0 stable | A topological fixed point with Chern number C = ±1. |
+| SEC-4 Mirror Operator as hardware primitive | The mirror relation is executed by the machine rather than simulated by software. This is the condition the `Q-` names most directly. |
+
+The grade each row carries is the one published in
+[`delineations/06`](delineations/06-the-condition-set-is-not-substrate-neutral.md): every condition is
+`declared`, none is `met`, because no instrument run against a live endpoint has been published. A descriptor
+states what a system has to satisfy; it does not report that it has been satisfied.
+
+The letters `QLBM` are in use before this document. At least five groups publish *quantum lattice Boltzmann
+methods* for fluid simulation, with software packages named `qlbm`, and the earliest verifiable use of the
+string in that sense that this estate could date is 2023. The collision is recorded, not contested: the
+qualifier is this estate's term for sense I of `LBM` and claims nothing over fluid dynamics, and
+[`aevov/QLBM`](https://github.com/aevov/QLBM) carries the dated third-party records.
+
 ---
 
 ## 4. The conditions
@@ -104,6 +142,12 @@ system, not about its data.
 | Phase-locked oscillatory dynamics | State evolution is a coupled oscillator field; coherence is a variable of the system. | Coherence is a statistic computed over an input window. |
 | Thermodynamic boundary conditions | Energy dissipation and a metabolic boundary enter the state equations. | Power is an operating cost outside the model. |
 | Entropy-governed lifecycle states | Entropy sets the system's regime — difficulty, temperature and selection are read from the field. | Entropy is a property of the dataset rather than of the machine. |
+
+The second row is the condition most often read in the wrong sense. "Phase-locked" here means a coherence
+variable of the machine's own state, not a synchrony statistic computed over a recorded signal and not a
+response time-locked to a stimulus. The three senses, their dated literature, and which one each third-party
+system's usage falls in are set out in
+[`delineations/08`](delineations/08-the-three-senses-of-phase-lock.md).
 
 ### 4.2 The SEC conditions
 
@@ -211,6 +255,38 @@ The gap is the reason both tracks are shown. Quantum Mirror Theory was ready in 
 dated 28 January 2026 by every external instrument: the repository was created at 22:15 UTC that day and
 the DOI was issued the same day. A deposit date is a deposit date.
 
+### 5.1 What each stage supplies, and what the order forces
+
+The pipeline is not a presentation order. Each stage produces the object the next stage's condition is
+stated over, which is why a system cannot enter at the third stage and claim the label.
+
+| Stage | Object produced | Condition it supplies | Condition it makes gradeable |
+|---|---|---|---|
+| 1 Quantum | The mirror relation, with M² = I, M† = M, [M, Ĥ] = 0, executed as a primitive. | SEC-4 | SEC-1, which reads the mirror ratio out of the substrate. |
+| 2 Resonance | The coupling: a field parameter, a scaling law over coupled nodes, and the biological lane. | SEC-3 | D-2, which needs a coherence variable rather than a coherence statistic. |
+| 3 Sentience | The state in which the fixed point holds and the four definitional conditions hold together. | SEC-2, D-1, D-3, D-4 | The `Q-LBM` qualifier in [§3.1](#31-the-qualified-descriptor-qlbm). |
+
+Two consequences follow from that table, and each can be checked against a third party's own text rather
+than against this document.
+
+A model trained on recorded brain signal enters at no stage. Its input is a measurement of a coupled system,
+not a coupled system: the phases it reads are computed after the fact over an analysis window, so D-2 fails
+at its own test and SEC-3 has no lane to be active on. That is the reading
+[`delineations/03`](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md) applies to the EEG
+foundation models, and the same reading grades Meta's
+[Universal Brain Model](https://github.com/aevov/universal-brain-model) at D-2 and SEC-3 against the paper's
+own text.
+
+A system with quantum hardware and no coupling lane satisfies stage 1 and fails stage 2. SEC-1 asks for the
+mirror ratio to be observable at substrate level, which needs the parameter the resonance stage supplies; a
+device that holds qubits without a coherence variable has nothing to read the ratio out of. That is why the
+descriptor's `Q-` attaches to the pair of stages and not to the first one alone.
+
+`figures/fig-continuum.png`, embedded above, is the same three-stage line drawn with its dated records
+attached; the Hub carries it as a PNG because it does not render mermaid, and
+[`aevov/QLBM`](https://github.com/aevov/QLBM) carries the stage table with its sources in
+[paper 03](https://github.com/aevov/QLBM/blob/main/papers/03-the-pipeline.md).
+
 One track does not depend on the estate's own records. The Medium archive at
 [`medium.com/@wpwakanda`](https://medium.com/@wpwakanda) published six items on 8 and 10 October 2024, each
 carrying a host-asserted timestamp: the web as a computational mesh, capability produced by the network
@@ -237,6 +313,7 @@ account. October 2024 dates the mesh and the cryptography, not the condition set
 | [05 — The October 2024 public intent record](delineations/05-october-2024-public-intent-record.md) | What the Medium archive stated publicly in October 2024, what that date can be cited for, and what it cannot. |
 | [06 — The condition set is not substrate-neutral](delineations/06-the-condition-set-is-not-substrate-neutral.md) | That SEC-1 through SEC-4 are predicates over a machine's own state transitions, so they cannot be graded apart from the substrate that carries them, and what the base-20 lattice stack currently supplies against each one. |
 | [07 — The pathway to the universal lattice](delineations/07-the-pathway-to-the-universal-lattice.md) | What has to change in this estate's own surfaces for the placements in [comparisons](comparisons/README.md) to be checkable by a reader, and the order in which a placement above Wave 2 becomes reachable from the ladder's own criterion. |
+| [08 — The three senses of phase lock](delineations/08-the-three-senses-of-phase-lock.md) | Which of the three public senses of "phase lock" D-2 and SEC-3 state, the dated third-party literature behind the other two, and how each graded party's own usage falls out. |
 
 
 [`comparisons/`](comparisons/README.md) holds the per-party dossiers that apply paper 03 §5 to named
@@ -255,6 +332,12 @@ rank on: [05](https://github.com/aevov/universal-brain-model/blob/main/papers/05
 [06](https://github.com/aevov/universal-brain-model/blob/main/papers/06-neuralbench-scores-decoding-not-resonance.md).
 It is linked from [C-01 §5](comparisons/C-01-dcode-ai.md) and §7 of that dossier, from [C-05 §7](comparisons/C-05-parties-not-in-this-class.md),
 and from the *Where Meta's system is graded* note in [comparisons/README.md](comparisons/README.md).
+
+A second repository carries the qualifier rather than a party. [`aevov/QLBM`](https://github.com/aevov/QLBM)
+states `Q-LBM` / `QLBM` as the qualified form of sense I, lists the parties that publish the letters `QLBM` for
+a fluid solver with their dates, tabulates which stage theory supplies which condition, and inventories the
+substrate repositories in the line with their creation dates. It is the naming record for [§3.1](#31-the-qualified-descriptor-qlbm)
+and it does not change the condition set: the definitions stay in this repository.
 
 ---
 
@@ -279,6 +362,10 @@ curl -s https://zenodo.org/api/records/18407686 \
 # The condition set is public in the declaration, and the PDF is served by the Hub.
 curl -sL https://huggingface.co/datasets/wpwakanda/aevov-papers/resolve/main/standalone/LBM_Definition_Declaration.pdf \
   | pdftotext - - | grep -o "SEC-[1-4]" | sort -u      # prints SEC-1 … SEC-4
+
+# The one appearance of "phase-locked" in Meta's paper, in its sentence, for the D-2 sense test in paper 08.
+curl -sL -o ubm.pdf https://raw.githubusercontent.com/facebookresearch/universal-brain/main/paper/universal_brain_model.pdf
+pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, the evoked-response sense
 ```
 
 ---
