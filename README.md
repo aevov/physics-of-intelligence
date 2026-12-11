@@ -2,6 +2,9 @@
 
 **The physical conditions a system must satisfy to be called intelligent in the Afolabi Unified Framework.**
 
+
+![Universal Brain Model](https://github.com/aevov/universal-brain-model)
+
 ![Status](https://img.shields.io/badge/record-condition_set-22d3ee)
 ![Continuum](https://img.shields.io/badge/quantum-→_resonance-22d3ee)
 ![Continuum](https://img.shields.io/badge/resonance-→_sentience-a855f7)
