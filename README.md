@@ -249,9 +249,13 @@ comparable to every other.
 
 One dossier grew into its own repository. [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model)
 grades the phrase *Universal Brain Model*, where the word at issue is *universal* rather than *large*: the same
-conditions, the same counted read over the party's own paper, and four papers of its own. It is linked from
-[C-01 §5](comparisons/C-01-dcode-ai.md) and §7 of that dossier, from [C-05 §7](comparisons/C-05-parties-not-in-this-class.md),
+conditions, the same counted read over the party's own paper, and six papers of its own. The last two add the
+comparison to Dcode.AI's *Large Brain Model* and place the NeuralBench benchmark that Meta's headline result is a
+rank on: [05](https://github.com/aevov/universal-brain-model/blob/main/papers/05-who-else-publishes-lbm.md),
+[06](https://github.com/aevov/universal-brain-model/blob/main/papers/06-neuralbench-scores-decoding-not-resonance.md).
+It is linked from [C-01 §5](comparisons/C-01-dcode-ai.md) and §7 of that dossier, from [C-05 §7](comparisons/C-05-parties-not-in-this-class.md),
 and from the *Where Meta's system is graded* note in [comparisons/README.md](comparisons/README.md).
+
 ---
 
 ## 7. Reproducing a check
