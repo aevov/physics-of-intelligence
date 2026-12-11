@@ -23,6 +23,7 @@ separates the architectures that do not meet them.
 | What does LBM name? | Four expansions, three of them simultaneous: see [§3](#3-what-lbm-names) and [`delineations/01`](delineations/01-large-language-model-versus-large-brain-model.md). |
 | What makes a system an LBM? | Four definitional conditions and four SEC conditions: see [§4](#4-the-conditions) and [`delineations/02`](delineations/02-lbm-qualification-conditions.md). |
 | Is reading a brain signal enough? | No. Reading is an input channel; the conditions are properties of a substrate: see [`delineations/03`](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md). |
+| Can the conditions be graded apart from the hardware? | No. Each is a predicate over the machine's own state transitions: see [`delineations/06`](delineations/06-the-condition-set-is-not-substrate-neutral.md). |
 | In what order was the work done? | Quantum → resonance → sentience, with readiness and verification dated separately: see [§5](#5-the-continuum) and [`delineations/04`](delineations/04-quantum-resonance-sentience-continuum.md). |
 
 Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation (Wa Àkàndá) ·
@@ -221,6 +222,7 @@ account. October 2024 dates the mesh and the cryptography, not the condition set
 | [03 — EEG-derived systems and the Large Brain Model label](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md) | Why a model trained on physiological signal is not an LBM, assessed against Dcode.AI's own published description. |
 | [04 — The quantum, resonance and sentience continuum](delineations/04-quantum-resonance-sentience-continuum.md) | Which theory supplies which condition, and the priority dating for each stage. |
 | [05 — The October 2024 public intent record](delineations/05-october-2024-public-intent-record.md) | What the Medium archive stated publicly in October 2024, what that date can be cited for, and what it cannot. |
+| [06 — The condition set is not substrate-neutral](delineations/06-the-condition-set-is-not-substrate-neutral.md) | That SEC-1 through SEC-4 are predicates over a machine's own state transitions, so they cannot be graded apart from the substrate that carries them, and what the base-20 lattice stack currently supplies against each one. |
 
 ---
 
