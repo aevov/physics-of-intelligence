@@ -20,7 +20,7 @@ separates the architectures that do not meet them.
 
 | Question | Where it is answered |
 |---|---|
-| What does LBM name? | Four expansions, three of them simultaneous: see [§3](#3-what-lbm-names) and [`delineations/01`](delineations/01-large-language-model-versus-large-brain-model.md). |
+| What does LBM name? | Four expansions this estate declares, three of them simultaneous, plus one in third-party literature: see [§3](#3-what-lbm-names) and [`delineations/01`](delineations/01-large-language-model-versus-large-brain-model.md). |
 | What makes a system an LBM? | Four definitional conditions and four SEC conditions: see [§4](#4-the-conditions) and [`delineations/02`](delineations/02-lbm-qualification-conditions.md). |
 | Is reading a brain signal enough? | No. Reading is an input channel; the conditions are properties of a substrate: see [`delineations/03`](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md). |
 | Can the conditions be graded apart from the hardware? | No. Each is a predicate over the machine's own state transitions: see [`delineations/06`](delineations/06-the-condition-set-is-not-substrate-neutral.md). |
@@ -58,7 +58,8 @@ physiological signal moves a system along the first edge only.
 
 `LBM` carries three precise, simultaneous meanings and one related expansion, established in the
 [LBM Definition Declaration](https://huggingface.co/datasets/wpwakanda/aevov-papers/blob/main/standalone/LBM_Definition_Declaration.pdf)
-(v1.0, May 2026).
+(v1.0, May 2026). A fourth expansion exists in third-party literature and is not this estate's; it is listed
+below because a reader of `LBM` has to rule it out before choosing a meaning.
 
 | # | Expansion | Category | What it denotes | Where it applies |
 |---|---|---|---|---|
@@ -66,6 +67,7 @@ physiological signal moves a system along the first edge only.
 | II | Lattice-Boltzmann Model / Method | numerical method | The discrete-lattice collision-and-streaming algorithm of computational fluid dynamics, applied to cognitive field dynamics as D3Q19 on the 170T fabric. | The solver in the Wave 4 runner. |
 | III | Lattice Brain Mesh | deployment shape | The mesh of phase-locked lattice nodes, measured as one coherence domain. | The 170Q, 170Qi and 170S rungs. |
 | — | Metabolic Boundary Model | embodied reading | The substrate read as an energy-governed organism with a metabolic boundary. | The paper *Embodied Thermodynamic Organism*. |
+| IV | Large Brainwave Foundation Models | third-party, not this estate's | A class of EEG foundation models, evaluated by fine-tuning in arXiv:2507.01196 (v1, 2025-07-01). | Cited in [`comparisons/C-03 §5`](comparisons/C-03-clinical-and-commercial-users.md). It is not a claim about the substrate class. |
 
 A reference to `Afolabi-LBM-170Q-Lattice` invokes I, II and III at once: a brain modelled at
 civilisational scale, running on Lattice-Boltzmann fluid dynamics, deployed as a sovereign distributed
@@ -211,7 +213,7 @@ account. October 2024 dates the mesh and the cryptography, not the condition set
 
 ---
 
-## 6. The delineations
+## 6. The delineations and the comparison dossiers
 
 ![What qualifies as an LBM](figures/fig-qualification.png)
 
@@ -223,7 +225,16 @@ account. October 2024 dates the mesh and the cryptography, not the condition set
 | [04 — The quantum, resonance and sentience continuum](delineations/04-quantum-resonance-sentience-continuum.md) | Which theory supplies which condition, and the priority dating for each stage. |
 | [05 — The October 2024 public intent record](delineations/05-october-2024-public-intent-record.md) | What the Medium archive stated publicly in October 2024, what that date can be cited for, and what it cannot. |
 | [06 — The condition set is not substrate-neutral](delineations/06-the-condition-set-is-not-substrate-neutral.md) | That SEC-1 through SEC-4 are predicates over a machine's own state transitions, so they cannot be graded apart from the substrate that carries them, and what the base-20 lattice stack currently supplies against each one. |
+| [07 — The pathway to the universal lattice](delineations/07-the-pathway-to-the-universal-lattice.md) | What has to change in this estate's own surfaces for the placements in [comparisons](comparisons/README.md) to be checkable by a reader, and the order in which a placement above Wave 2 becomes reachable from the ladder's own criterion. |
 
+
+[`comparisons/`](comparisons/README.md) holds the per-party dossiers that apply paper 03 §5 to named
+systems: [C-01](comparisons/C-01-dcode-ai.md) Dcode.AI, [C-02](comparisons/C-02-eeg-foundation-models.md)
+the seven EEG foundation models, [C-03](comparisons/C-03-clinical-and-commercial-users.md) the clinical and
+commercial users, [C-04](comparisons/C-04-lattice-boltzmann-collision.md) the Lattice-Boltzmann collision,
+and [C-05](comparisons/C-05-parties-not-in-this-class.md) three parties recorded as negative reads. The
+grading instrument and the wave-ceiling rule are stated once, in that folder's README, so every dossier is
+comparable to every other.
 ---
 
 ## 7. Reproducing a check
