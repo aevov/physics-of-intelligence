@@ -373,7 +373,9 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
 ## 8. Scope
 
 - This repository states conditions and dates. It does not carry the lattice computing specification;
-  that is documented in [`aevov/lattice-computing-docs`](https://github.com/aevov/lattice-computing-docs).
+  that is documented in `aevov/lattice-computing-docs`, which answers HTTP 404 to an anonymous request at
+  this document's read date (2026-12-11), so it is named here rather than linked.
+  [Paper 06](delineations/06-the-condition-set-is-not-substrate-neutral.md) §1 and §9 record that read.
 - It does not carry the wave-ladder criteria or the transport specifications; those are in
   [`aevov/quantum-web-standards`](https://github.com/aevov/quantum-web-standards).
 - Statements about third-party systems are readings of their own published material, with the read date

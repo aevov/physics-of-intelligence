@@ -51,7 +51,8 @@ boundary and a measured coherence variable, or it does not.
 1. It does not claim an LLM cannot reason, or that LBM systems can. Capability is not the axis.
 2. It does not claim the LBM architecture is built. The condition set is a specification; the status of
    each component is recorded separately in the estate, and the substrate it describes is documented in
-   [lattice-computing-docs](https://github.com/aevov/lattice-computing-docs).
+   `aevov/lattice-computing-docs`, which answers HTTP 404 to an anonymous request at this paper's read date
+   (2026-12-11) and is named rather than linked for that reason.
 3. It does not claim the term LBM was invented here and nowhere else. It claims a specific definition,
    publicly declared, with the dating given in [paper 04](04-quantum-resonance-sentience-continuum.md).
 4. It does not treat Lattice-Boltzmann usage as evidence of an LBM. A CFD solver inside a language model
