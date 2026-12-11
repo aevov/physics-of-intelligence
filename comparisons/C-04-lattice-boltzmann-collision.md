@@ -27,11 +27,18 @@ measures this estate's own use of `LBM`, and §9 states what a change in either 
 
 ## 2. Materials read
 
-All artifacts fetched and read on 2026-12-11. Four records in the working tree of this folder's parent carry
+All artifacts fetched and read on 2026-12-11. Five records in the working tree of this folder's parent carry
 the reads: `cmp-evidence/c04/read.txt` (volume queries and the abstract parses),
 `cmp-evidence/c04/hyphenation.txt` (the spelling census), `cmp-evidence/c04/c02-crosscheck.txt` (the recount
-of C-02's label totals over its 14 artifacts) and `cmp-evidence/c04/neuronance-anchor-verify.txt` (the fresh
-clone that reproduces this folder's README citation basis for Neuronance line numbers).
+of C-02's label totals over its 14 artifacts), `cmp-evidence/c04/neuronance-anchor-verify.txt` (the fresh
+clone that reproduces this folder's README citation basis for Neuronance line numbers) and
+`cmp-evidence/c04/readme-first-use.txt` (the five estate README reads in §8).
+
+Those paths are not in this repository: `cmp-evidence/` sits outside the published tree, so no link here
+resolves to it. Every figure below is therefore reproduced from public material by the commands in §11, and
+each row states the bytes and the digest of the artifact those commands returned on 2026-12-11. The card was
+read twice on that date, at 27,577 bytes and then at 28,157 bytes; the four card passages quoted in §8 were
+re-located in the later served copy and the line numbers below are the ones that hold in it.
 
 | Artifact | Source | Bytes | SHA-256 (first 16) |
 |---|---|---|---|
@@ -45,7 +52,13 @@ clone that reproduces this folder's README citation basis for Neuronance line nu
 | 2026 record C | arXiv:2611.28609 abstract page | 42,248 | `127c5c57a5e06a86` |
 | 2026 record D | arXiv:2611.09245 abstract page | 39,997 | `d8f0d2c596a3dd62` |
 | 2026 record E | arXiv:2611.07137 abstract page | 42,100 | `71b6074c9c4a3d46` |
-| Flagship card, served | `hf-aevov/card-served-20261211T011634Z.md` | 27,577 | `cde7bb932456d066` |
+| Flagship card, local read of the served copy | `hf-aevov/card-served-20261211T011634Z.md` | 27,577 | `cde7bb932456d066` |
+| Flagship card, re-read from the Hub at 19:18Z | `datasets/wpwakanda/aevov` `README.md` | 28,157 | `50be828f2c845742` |
+| `Afolabi-LBM-170B-Lattice` README | raw.githubusercontent, `main` | 12,127 | `b7353f0724eb72ce` |
+| `Afolabi-LBM-170T-Lattice` README | raw.githubusercontent, `main` | 4,303 | `0af84eb5392e9066` |
+| `Afolabi-LBM-170Q-Lattice` README | raw.githubusercontent, `main` | 1,375 | `86ef1581b9a7291a` |
+| `Afolabi-LBM-170Qi-Lattice` README | raw.githubusercontent, `main` | 1,452 | `d21d6068a716a914` |
+| `Afolabi-LBM-170S-Lattice` README | raw.githubusercontent, `main` | 1,501 | `4f278ca871859c62` |
 
 The five 2026 records were selected by a stated rule rather than by convenience: they are the arXiv
 announcements of 4 November to 8 December 2026 that appear in the `"lattice boltzmann" LBM` result set and
@@ -231,25 +244,54 @@ Two defects are recorded against the same corpus, because the folder's rules req
 it can measure.
 
 First, hyphenation. This estate's own surfaces hyphenate the pair where it modifies a noun in some places and
-leave it open in others, and the same document does both. A census over every `*.md` file in the working tree of this
-folder's parent, generated as `cmp-evidence/c04/hyphenation.txt` on 2026-12-11:
+leave it open in others, and the same document does both. Two reads of that are recorded, because the first was
+taken over a working tree and a working tree grows while a dossier is written into it.
+
+Read A, over every `*.md` file in the working tree of this folder's parent, generated as
+`cmp-evidence/c04/hyphenation.txt` at 2026-12-11T18:55:36Z:
+
+| Spelling | Occurrences at 18:55Z | Occurrences of the same command at 19:18Z |
+|---|---|---|
+| `Lattice Boltzmann` | 114 | 125 |
+| `lattice Boltzmann` | 78 | 93 |
+| `Lattice-Boltzmann` | 53 | 68 |
+| `lattice-boltzmann` | 9 | 16 |
+| `lattice boltzmann` | 4 | 12 |
+| unhyphenated total | 196 | 230 |
+| hyphenated total | 62 | 84 |
+
+The second column is not a correction of the first. Both columns come from one command run at two stamps, and
+everything that changed between them is text this folder's own two new documents wrote, including the commands
+in §11, which spell every variant. A count over a tree that holds the dossier being written rises as the dossier
+is edited, which is why the published-estate read below is the one §8 closes on.
+
+That tree covers 92 files at the first stamp and 94 at the second, including drafts, served-card read-backs and
+cached clones, so it measures the working tree and not the published estate. The same file appears in the tree
+more than once under different names — `card-served-*.md`, `card-readback.md`, `rb2.md`, `README-merged.md` are
+copies of one card — and a count over the tree therefore weights the card.
+
+Read B, over the 21 served markdown files a reader can fetch, generated as
+`cmp-evidence/c04/hyphenation-published.txt` at 2026-12-11T19:18:13Z. The corpus is the 15 markdown files
+`git ls-files` returns for this repository, the five `Afolabi-LBM-170*-Lattice` READMEs, and the flagship card
+served at `datasets/wpwakanda/aevov` (28,157 bytes, sha256-16 `50be828f2c845742`, 393 lines):
 
 | Spelling | Occurrences |
 |---|---|
-| `Lattice Boltzmann` | 114 |
-| `lattice Boltzmann` | 78 |
-| `Lattice-Boltzmann` | 53 |
+| `Lattice Boltzmann` | 10 |
+| `lattice Boltzmann` | 20 |
+| `Lattice-Boltzmann` | 25 |
 | `lattice-boltzmann` | 9 |
-| `lattice boltzmann` | 4 |
-| unhyphenated total | 196 |
-| hyphenated total | 62 |
+| `lattice boltzmann` | 11 |
+| unhyphenated total | 41 |
+| hyphenated total | 34 |
 
-The census covers 92 files, including drafts, served-card read-backs and cached clones, so it measures the
-working tree and not the published estate. That scope is stated because the same file appears in the tree more
-than once under different names — `card-served-*.md`, `card-readback.md`, `rb2.md`, `README-merged.md` are
-copies of one card — and a count over the tree therefore weights the card. The published estate needs a
-separate read before this row is closed. The five CFD records in §5 print the phrase unhyphenated in every
-instance, so the hyphen is this estate's own convention and not a borrowed one.
+Fourteen of the 21 files carry at least one spelling. The hyphen is not the minority convention on the published
+surfaces: `Lattice-Boltzmann` alone is the most common spelling there, 25 occurrences against 20 for
+`lattice Boltzmann`. What the published read does show is that both forms stand in the same corpus and in the
+same files. The card carries 2 hyphenated occurrences, and its senses table at `:286` writes
+`Lattice-Boltzmann Model / Method` while its prose at `:124` writes `the lattice Boltzmann model`. §11 publishes
+the fetch-and-count. The five CFD records in §5 print the phrase unhyphenated in every instance, so the hyphen
+is this estate's own convention and not a borrowed one.
 
 Second, the repository names. `LBM` is unexpanded inside a name, and a name cannot carry a parenthetical:
 
@@ -270,10 +312,39 @@ The card makes the triple loading explicit at `:290-292`:
 
 An intentional triple sense in a name is a defensible choice for an author who states it. It is only
 defensible if the statement is reachable from the name, which for a GitHub repository means the first lines of
-its README. Whether each of the five `Afolabi-LBM-*` READMEs expands `LBM` in its opening lines is a check this
-folder has not run; no local clone of those repositories was read on 2026-12-11. It is listed in
-[delineations/07](../delineations/07-the-pathway-to-the-universal-lattice.md) as estate work, together with the
-Wave-2 criterion gap recorded in this folder's README.
+its README. That check was run on 2026-12-11 against the served `main` README of each of the five repositories.
+The read is recorded in `cmp-evidence/c04/readme-first-use.txt` and its commands are in §11.
+
+| Repository | Bytes served | First line carrying `LBM` | First line carrying any expansion | Which sense that line expands |
+|---|---|---|---|---|
+| `Afolabi-LBM-170B-Lattice` | 12,127 | 1 | 20 | I — `the **Large Brain Model (LBM-170B)**—the core cognitive engine` (bold as served) |
+| `Afolabi-LBM-170T-Lattice` | 4,303 | 1 | 3 | II — "170 Trillion parameter Lattice-Boltzmann consciousness substrate" |
+| `Afolabi-LBM-170Q-Lattice` | 1,375 | 1 | 3 | II — same form, "Quadrillion" |
+| `Afolabi-LBM-170Qi-Lattice` | 1,452 | 1 | 3 | II — same form, "Quintillion" |
+| `Afolabi-LBM-170S-Lattice` | 1,501 | 1 | 3 | II — same form, "Sextillion" |
+
+Two results come out of that table, and the second is a defect against the estate rather than against a third
+party.
+
+Over the whole file, every one of the five READMEs carries at least one declared expansion beside `LBM`, so a
+reader who opens the page finds the term spelled out somewhere on it. Restricting to the first ten lines — the
+window a search-result snippet covers, and the window the check in
+[delineations/07 §4](../delineations/07-the-pathway-to-the-universal-lattice.md) names — the picture splits. The
+loop there, run 2026-12-11 and recorded as `cmp-evidence/c04/itemB-first-ten-lines.txt`, prints `LBM` on 2 of
+170B's first 10 lines with 0 expansions in that window, and 1 line carrying `LBM` with 1 expansion for each of
+170Q, 170Qi, 170S and 170T. 170B's expansion sits at line 20, below the window.
+
+Four of the five expand it to sense II and to sense II only. Across those four READMEs the string *Large Brain*
+appears on 0 lines and *Lattice Brain Mesh* on 0 lines, while *Lattice-Boltzmann* appears on 1–2 lines each. The
+170Q README's own body describes a Kuramoto oscillator network scaled to 8192 dimensions and a planet-spanning
+mesh, which is sense I and sense III material, and it never attaches either name to the abbreviation. A reader
+who reaches `Afolabi-LBM-170Q-Lattice` from the name alone meets the reading §5 and §6 show the CFD
+population already carries, and the card's triple loading at `:290-292` is not reachable from that page. Sense III is
+carried by none of the five READMEs.
+
+This is the estate's own text, so the remedy is estate work and not an ask of anyone else. It is item B in
+[delineations/07](../delineations/07-the-pathway-to-the-universal-lattice.md), now graded against a measured
+read rather than listed as unrun, and §9 records what would close it.
 
 ## 9. What would move a row
 
@@ -282,8 +353,8 @@ Wave-2 criterion gap recorded in this folder's README.
 | A `large brain model` record that also carries `lattice boltzmann` in its metadata | §4's zero-overlap finding, which is the number the rest of this dossier depends on |
 | A sense-I paper that abbreviates its own term to `LBM` in the abstract | C-02 §5's count of 0, and §5's contrast paragraph |
 | An arXiv record older than `comp-gas/9303001` carrying the phrase | §3's date gap and §6 |
-| A published `Afolabi-LBM-*` README that does not expand the abbreviation in its opening lines | §8's second defect, from listed-to-measured |
-| A census over the published estate rather than this working tree | §8's first defect, from tree-scope to published-scope |
+| A served `Afolabi-LBM-*` README that carries sense I or sense III beside the abbreviation | §8's second defect, from a partial expansion to a closed one |
+| A published surface that resolves the two spellings to one | §8's first defect, which is now measured on the served estate and remains open as a copy question |
 
 ## 10. What this dossier does not say
 
@@ -302,3 +373,100 @@ Wave-2 criterion gap recorded in this folder's README.
   presence.
 - It does not treat the 1993 record's abstract as evidence about the abbreviation's later use. That record has
   0 occurrences of `LBM`, which supports §6's point about naming-in-full and nothing further.
+
+## 11. Commands behind every figure in this dossier
+
+Each block ran on 2026-12-11 against public material and needs no file from this repository. The arXiv search
+UI indexes record metadata, not PDF full text, so a count below is a count of metadata entries.
+
+```bash
+# §4's volume figures. Each prints the "of N results" line the page carries.
+for q in '%22lattice+boltzmann%22' '%22lattice+boltzmann+method%22' \
+         '%22lattice+boltzmann%22+LBM' '%22large+brain+model%22' \
+         '%22large+brain+model%22+%22lattice+boltzmann%22' 'EEG+%22foundation+model%22'; do
+  printf '%-50s %s\n' "$q" "\
+$(curl -s "https://arxiv.org/search/?searchtype=all&query=$q" | grep -oE 'of [0-9,]+ results' | head -1)"
+done
+# Expected on the 2026-12-11 read: 1,904 / 988 / 366 / 3 / no such line / 267.
+
+# §5's five abstract pages, then the per-record counts.
+for id in 2612.12953 2612.02030 2611.28609 2611.09245 2611.07137; do
+  curl -sL -o "abs_$id.html" "https://arxiv.org/abs/$id"
+  printf '%-14s LBM=%-3s LargeBrain=%s\n' "$id" \
+    "$(grep -o 'LBM' "abs_$id.html" | wc -l)" "$(grep -c 'Large Brain' "abs_$id.html")"
+done
+# Expected: 3/0, 6/0, 13/0, 14/0, 7/0.
+
+# §6's oldest record. The raw page carries anchor markup inside the dateline, so it is stripped.
+curl -s https://arxiv.org/abs/comp-gas/9303001 \
+  | grep -oE 'Submitted on [0-9]+ Mar 1993[^]]*' | sed -e 's/<[^>]*>//g'
+# Expected: Submitted on 4 Mar 1993 (v1), last revised 5 Mar 1993 (this version, v2)
+
+# §8's second defect: the five estate READMEs.
+for r in Afolabi-LBM-170B-Lattice Afolabi-LBM-170T-Lattice Afolabi-LBM-170Q-Lattice \
+         Afolabi-LBM-170Qi-Lattice Afolabi-LBM-170S-Lattice; do
+  curl -sL -o "$r.md" "https://raw.githubusercontent.com/aevov/$r/main/README.md"
+  printf '%-30s firstLBM=%-3s firstExpansion=%-4s LargeBrain=%-2s LatticeBrainMesh=%-2s LatticeBoltzmann=%s\n' \
+    "$r" "$(grep -n 'LBM' "$r.md" | head -1 | cut -d: -f1)" \
+    "$(grep -nEi 'large brain model|lattice[- ]brain[- ]mesh|lattice[- ]boltzmann' "$r.md" | head -1 | cut -d: -f1)" \
+    "$(grep -ci 'large brain' "$r.md")" "$(grep -ci 'lattice brain mesh' "$r.md")" \
+    "$(grep -c 'Lattice-Boltzmann' "$r.md")"
+done
+# Expected: firstLBM 1 in all five; firstExpansion 20 for 170B and 3 for the other four;
+# LargeBrain 1/0/0/0/0; LatticeBrainMesh 0 in all five; LatticeBoltzmann 0/2/1/1/2.
+
+# §8's strict window: only the first ten lines of each README, the part a search snippet shows.
+for r in Afolabi-LBM-170B-Lattice Afolabi-LBM-170T-Lattice Afolabi-LBM-170Q-Lattice \
+         Afolabi-LBM-170Qi-Lattice Afolabi-LBM-170S-Lattice; do
+  curl -sL -o "$r.md" "https://raw.githubusercontent.com/aevov/$r/main/README.md"
+  printf '%-30s LBM-lines=%s expansion-lines=%s\n' "$r" \
+    "$(head -10 "$r.md" | grep -c 'LBM')" \
+    "$(head -10 "$r.md" | grep -Eoc 'Large Brain Model|Lattice[- ]Boltzmann|Lattice Brain Mesh|Metabolic Boundary')"
+done
+# Expected on the 2026-12-11 read: 170B 2/0; the other four 1/1 each.
+```
+
+
+```bash
+# §8's second read: the published estate, 21 files a reader can fetch.
+base=https://raw.githubusercontent.com/aevov/physics-of-intelligence/main
+mkdir -p pub && cd pub
+for f in README.md comparisons/README.md comparisons/C-01-dcode-ai.md \
+                comparisons/C-02-eeg-foundation-models.md \
+                comparisons/C-03-clinical-and-commercial-users.md \
+                comparisons/C-04-lattice-boltzmann-collision.md \
+                comparisons/C-05-parties-not-in-this-class.md delineations/README.md \
+                delineations/01-large-language-model-versus-large-brain-model.md \
+                delineations/02-lbm-qualification-conditions.md \
+                delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md \
+                delineations/04-quantum-resonance-sentience-continuum.md \
+                delineations/05-october-2024-public-intent-record.md \
+                delineations/06-the-condition-set-is-not-substrate-neutral.md \
+                delineations/07-the-pathway-to-the-universal-lattice.md); do
+  curl -sL -o "$(echo "$f" | tr '/' '_')" "$base/$f"
+done
+for r in Afolabi-LBM-170B-Lattice Afolabi-LBM-170T-Lattice Afolabi-LBM-170Q-Lattice \
+         Afolabi-LBM-170Qi-Lattice Afolabi-LBM-170S-Lattice; do
+  curl -sL -o "rpm_$r.md" "https://raw.githubusercontent.com/aevov/$r/main/README.md"
+done
+curl -sL -o card.md https://huggingface.co/datasets/wpwakanda/aevov/resolve/main/README.md
+ls *.md | wc -l                                   # 21
+for pat in 'Lattice Boltzmann' 'lattice Boltzmann' 'Lattice-Boltzmann' lattice-boltzmann 'lattice boltzmann'; do
+  printf '%-20s %s\n' "$pat" "$(grep -rnoF "$pat" . | wc -l)"
+done
+# Expected on the 2026-12-11T19:18Z read: 10 / 20 / 25 / 9 / 11, unhyphenated 41, hyphenated 34,
+# 14 files carrying at least one spelling. A reader who gets other numbers is looking at a
+# later revision of the estate, and §9's first row is about the estate, not this dossier.
+
+# §8's Read A, the same census over a working tree. Run it from the directory that holds this folder's
+# parent. Its output rises as documents in that tree are edited, which is the reason §8 closes on the
+# served corpus above and not on this one.
+for pat in 'Lattice Boltzmann' 'lattice Boltzmann' 'Lattice-Boltzmann' \
+           'lattice-boltzmann' 'lattice boltzmann'; do
+  printf '%-20s %s\n' "$pat" "$(grep -rnoF --include='*.md' "$pat" . | wc -l)"
+done
+# The 2026-12-11T18:55Z read printed 114 / 78 / 53 / 9 / 4 over 92 files; the 19:18Z re-read of the same
+# command printed 125 / 93 / 68 / 16 / 12 over 94.
+```
+`grep -c` counts lines carrying a match and `grep -o | wc -l` counts matches. Both forms are labelled where
+they are used, and the two differ on this corpus only for `LBM` inside a single abstract line.

@@ -23,14 +23,19 @@ One rule from the comparisons folder carries over. A dated record is corrected b
 rewriting a row. Items below therefore state the read that opened them, so that the correction is visible as a
 change against a measured starting point.
 
+Evidence paths of the form `cmp-evidence/c04/…` name the working records of the session that measured them and
+are not files in this repository, so no link here resolves to them. Every figure they support is reproduced
+inside the published tree from public hosts: by the blocks in §4 and §8 of this paper, and by
+[C-04 §11](../comparisons/C-04-lattice-boltzmann-collision.md) for the hyphenation and repository reads.
+
 ## 2. Items opened by the comparison folder
 
 | ID | Gap | Evidence | Artifact to change | Closure test | Status |
 |---|---|---|---|---|---|
 | A | The wave ladder's Wave 2 is labelled for transformers, and its bound is argued from softmax attention, so it does not reach a state-space or recurrent model on its own terms | [C-01 §6](../comparisons/C-01-dcode-ai.md), Dcode's on-device Mamba-2 U-Net; served Neuronance `README.md:226`, `:239` | The Wave-2 row and the bound sentence in the Neuronance README | A Wave-2 criterion that names a mechanism, plus one graded state-space system placed by that criterion rather than by the label | open |
-| B | `LBM` is unexpanded inside five public repository names, and their READMEs have not been read | [C-04 §8](../comparisons/C-04-lattice-boltzmann-collision.md): 275 mentions of `Afolabi-LBM-*` in this tree | The opening lines of each `Afolabi-LBM-*` README | `grep` over the first ten lines of each README finds an expansion of `LBM` | open, not yet measured |
+| B | The five public `Afolabi-LBM-*` repository names expand `LBM` to one sense each, not to the three the card states | [C-04 §8](../comparisons/C-04-lattice-boltzmann-collision.md), measured 2026-12-11: served READMEs of all five, `cmp-evidence/c04/readme-first-use.txt` and `itemB-first-ten-lines.txt` | The opening lines of each `Afolabi-LBM-*` README | The per-sense block in C-04 §11, re-run, prints `LargeBrain` ≥ 1, `LatticeBoltzmann` ≥ 1 and `LatticeBrainMesh` ≥ 1 for each of the five | measured; open as a copy question |
 | C | One served surface spells sense II two ways | Measured 2026-12-11 on `card-served-20261211T011634Z.md`: `lattice Boltzmann` 4, `Lattice-Boltzmann` 2 | The flagship card, then the lattice-computing docs | One spelling per grammatical role, across the served card read back from the Hub | open |
-| D | The estate's own tree is inconsistent about the hyphen at scale | [C-04 §8](../comparisons/C-04-lattice-boltzmann-collision.md): 196 unhyphenated against 62 hyphenated over 92 files, scoped to the working tree | Published surfaces only, after a census rooted in the published estate rather than in drafts | A published-estate census with the file set named and the digest of each file recorded | open, tree-scope only |
+| D | The estate's published surfaces are inconsistent about the hyphen at scale | [C-04 §8](../comparisons/C-04-lattice-boltzmann-collision.md) Read B, measured 2026-12-11 over the 21 served files a reader can fetch: 41 unhyphenated against 34 hyphenated, 14 of the 21 files carrying at least one spelling (`cmp-evidence/c04/hyphenation-published.txt`) | Published surfaces only, the file set named in §11 of that dossier | One spelling per grammatical role across the served corpus, re-counted by the published command | measured; open as a copy question |
 | E | `LBM` has a fourth expansion in third-party literature that the estate's senses blocks do not carry | [C-03 §5](../comparisons/C-03-clinical-and-commercial-users.md): arXiv:2507.01196 "Large Brainwave Foundation Models (LBMs)", v1 2025-07-01 | The four-sense table in the card, in the Definition Declaration, and in `comparisons/README.md` | Each surface lists the third-party expansion as a sense it does not control | partly landed: `comparisons/README.md` carries it, the card does not |
 | F | Neuronance line citations drift between the served file and older checkouts | Measured 2026-12-11: served README 67,266 B / 1,184 lines, sha256 `a3847cd4…`; a checkout five commits behind reads the same sentences two lines earlier | Every page in this estate that cites Neuronance by line number | A digest plus a string to grep, next to each line number | landed in `comparisons/README.md`; open elsewhere |
 | G | No party in the comparison folder has published an instrument run, so no third-party Wave row can rise by argument | [C-01 §6](../comparisons/C-01-dcode-ai.md), [C-03 §6](../comparisons/C-03-clinical-and-commercial-users.md), C-02 §9 | Nothing to change in a third party's material; the estate's own run is the demonstration | One RCB, MTI and APB run of this estate's served endpoint, published with constants, model id, seed and per-item scores | open |
@@ -69,7 +74,8 @@ under the new row, with the old label-based citation removed.
 ## 4. Item B, the repository names
 
 Five repositories in the `Afolabi-LBM-*` family are referenced from this tree: the 170B, 170Q, 170Qi, 170S and
-170T rungs, 275 mentions in total. The card states at `:290-292` that the name is deliberately triple-loaded:
+170T rungs, 275 mentions in total. The flagship card states at `:290-292` that the name is deliberately
+triple-loaded — served card 28,157 bytes over 393 lines, sha256-16 `50be828f2c845742`, read back 2026-12-11:
 
 > "The polysemy is stated as intentional in that document: a reference to `Afolabi-LBM-170Q-Lattice` invokes
 > all three at once — a brain modelled at civilisational scale (I), running on Lattice-Boltzmann fluid
@@ -77,12 +83,13 @@ Five repositories in the `Afolabi-LBM-*` family are referenced from this tree: t
 
 A name cannot carry a parenthetical, so the disambiguation has to be reachable from the name. For a GitHub
 repository that means the first lines of the README, which is also what a search-result snippet and the
-repository description field show. The check is short and has not been run: as of 2026-12-11 no clone of any
-`Afolabi-LBM-*` repository was read in the session that produced C-04.
+repository description field show. The check below ran on 2026-12-11 against each repository's served `main`
+branch; the read is recorded as `cmp-evidence/c04/itemB-first-ten-lines.txt` and reproduced by the block in
+[C-04 §11](../comparisons/C-04-lattice-boltzmann-collision.md).
 
 ```sh
 for r in 170B 170Q 170Qi 170S 170T; do
-  d=$(mktemp -d); git clone -q --depth 1 "https://github.com/aevov/Afolabi-LBM-$r-Lattice" "$d" 2>/dev/null || { echo "$r CLONE-FAILED"; continue; }
+  d=$(mktemp -d); git clone -q --depth 1 --no-hardlinks "https://github.com/aevov/Afolabi-LBM-$r-Lattice" "$d" 2>/dev/null || { echo "$r CLONE-FAILED"; continue; }
   printf '%-6s first-10-lines LBM hits=%s expansions=%s\n' "$r" \
     "$(head -10 "$d/README.md" | grep -c 'LBM')" \
     "$(head -10 "$d/README.md" | grep -Eoc 'Large Brain Model|Lattice[- ]Boltzmann|Lattice Brain Mesh|Metabolic Boundary')"
@@ -90,10 +97,37 @@ for r in 170B 170Q 170Qi 170S 170T; do
 done
 ```
 
-A repository whose first ten lines print `LBM` with no expansion is the defect this folder reports against
-Dcode and BioSerenity, appearing on this estate's own surface. Closing item B means either the line exists already, in
-which case the read is recorded and the item is closed as not-a-defect, or it does not and each README gains an
-opening sentence.
+```text
+170B   first-10-lines LBM hits=2 expansions=0
+170Q   first-10-lines LBM hits=1 expansions=1
+170Qi  first-10-lines LBM hits=1 expansions=1
+170S   first-10-lines LBM hits=1 expansions=1
+170T   first-10-lines LBM hits=1 expansions=1
+```
+
+Both counters are `grep -c` style, so they count lines carrying a match rather than matches. 170B prints `LBM`
+on 2 of its first 10 lines with no expansion in that window; its expansion is at line 20 and reads
+*Large Brain Model*, sense I. Each of the other four prints `LBM` on one line and carries one expansion line at
+line 3, and in every case that expansion is *Lattice-Boltzmann*, sense II.
+
+So the defect is not the one this item was opened with. Every one of the five READMEs does expand the
+abbreviation somewhere on the page. What the read shows is that four of five expand it to sense II only: across
+those four files the string *Large Brain* appears on 0 lines and *Lattice Brain Mesh* on 0 lines
+([C-04 §8](../comparisons/C-04-lattice-boltzmann-collision.md) publishes the per-file counts), while the card
+at `:290-292` states that the same name invokes all three senses at once. 170B is the mirror case: it carries
+sense I on line 20 and never carries sense II. Sense III is named on no line of any of the five.
+
+That is the defect this folder grades in third parties — a term used where the served page supports one reading
+and the author's own documentation claims another — appearing on this estate's surface. The remedy is one
+sentence at the top of each of the five READMEs naming the senses that page carries, which is estate copy work
+and not a change to the conditions.
+
+The closure test is the per-sense block in
+[C-04 §11](../comparisons/C-04-lattice-boltzmann-collision.md), which counts lines carrying each sense word in
+each served README. Item B closes when every one of the five rows prints `LargeBrain` ≥ 1,
+`LatticeBoltzmann` ≥ 1 and `LatticeBrainMesh` ≥ 1. The 2026-12-11 read prints 170B `1/0/0` and each of the other
+four `0/1–2/0`, so the test fails today on sense III for all five, and on sense I or sense II for every
+individual repository.
 
 ## 5. Item C, one document two spellings
 
@@ -183,9 +217,10 @@ it at
   argued from the ladder's own definition of `R`.
 - It does not claim the estate's Wave placements are earned. cr8OS is graded `declared` in paper 06 and stays
   `declared` until step 4 of §7 lands.
-- It does not treat the counts in §5 and §6 of C-04 as counts over the published estate. That census covers
-  92 files including drafts and duplicate copies of one card; item D exists to replace it with a published-scope
-  read.
+- It does not treat the 92-file tree census as the estate's figure. That read covers drafts, served-card
+  read-backs and cached clones, in which one card appears under several names. Item D is stated against the 21
+  served files listed in [C-04 §11](../comparisons/C-04-lattice-boltzmann-collision.md), and both reads are
+  printed side by side there with their stamps.
 - It does not date the abbreviation's first use in journals outside arXiv. C-04 §6 bounds its claim to the
   oldest record this host could reach, `comp-gas/9303001`, submitted 4 March 1993.
 - It does not say any item here is owed to a third party. The dossiers in the comparison folder grade
