@@ -235,6 +235,12 @@ commercial users, [C-04](comparisons/C-04-lattice-boltzmann-collision.md) the La
 and [C-05](comparisons/C-05-parties-not-in-this-class.md) three parties recorded as negative reads. The
 grading instrument and the wave-ceiling rule are stated once, in that folder's README, so every dossier is
 comparable to every other.
+
+One dossier grew into its own repository. [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model)
+grades the phrase *Universal Brain Model*, where the word at issue is *universal* rather than *large*: the same
+conditions, the same counted read over the party's own paper, and four papers of its own. It is linked from
+[C-01 §5](comparisons/C-01-dcode-ai.md) and §7 of that dossier, from [C-05 §7](comparisons/C-05-parties-not-in-this-class.md),
+and from the *Where Meta's system is graded* note in [comparisons/README.md](comparisons/README.md).
 ---
 
 ## 7. Reproducing a check
