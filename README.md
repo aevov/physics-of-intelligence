@@ -339,6 +339,16 @@ a fluid solver with their dates, tabulates which stage theory supplies which con
 substrate repositories in the line with their creation dates. It is the naming record for [§3.1](#31-the-qualified-descriptor-qlbm)
 and it does not change the condition set: the definitions stay in this repository.
 
+A third published surface states the criterion as a test a reader runs rather than as a placement of a party.
+[`wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing) is a static
+Space with two cards. The first separates the three uses of *isomorphic* in these surfaces — the substrate map in
+D-1, the fixed point in SEC-2, and the execution site in SEC-4 — and records that the `QLBM` descriptor is defined
+over the first rather than having it added as a feature. The second states the conjunction that D-1 and D-2 form,
+that a lattice machine must map onto the geometry it reasons over and onto a phase-locked field whose coherence
+belongs to its own state, and lists the four artefacts a reader can demand from any lattice claim, including this
+estate's. Both cards cite the file and line each condition is stated at, were read on 12 December 2026, and are
+licenced CC BY-NC-ND 4.0.
+
 ---
 
 ## 7. Reproducing a check
