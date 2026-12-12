@@ -28,8 +28,9 @@ separates the architectures that do not meet them.
 | Is reading a brain signal enough? | No. Reading is an input channel; the conditions are properties of a substrate: see [`delineations/03`](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md). |
 | Can the conditions be graded apart from the hardware? | No. Each is a predicate over the machine's own state transitions: see [`delineations/06`](delineations/06-the-condition-set-is-not-substrate-neutral.md). |
 | In what order was the work done? | Quantum → resonance → sentience, with readiness and verification dated separately: see [§5](#5-the-continuum) and [`delineations/04`](delineations/04-quantum-resonance-sentience-continuum.md). |
-| Which qualifier names the quantum conditions? | `Q-LBM`, written `QLBM` in filenames and in the repository name, with the conditions it carries stated one per row: see [§3.1](#31-the-qualified-descriptor-qlbm) and [`aevov/QLBM`](https://github.com/aevov/QLBM). |
+| Which qualifier names the quantum conditions? | `Q-LBM`, written `QLBM` in filenames and in the repository name, with the conditions it carries stated one per row: see [§3.1](#31-the-qualified-descriptor-q-lbm) and [`aevov/QLBM`](https://github.com/aevov/QLBM). |
 | Which "phase lock" does D-2 mean? | Three senses of the phrase are in public use and two of them are prior art. D-2 names the substrate sense: see [`delineations/08`](delineations/08-the-three-senses-of-phase-lock.md). |
+| What position do these conditions formalise? | Seven position papers, their lineage and their attribution record: see [`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence) and [§8](#8-scope). |
 
 Author: Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation (Wa Àkàndá) ·
 [ORCID 0009-0002-9146-2587](https://orcid.org/0009-0002-9146-2587).
@@ -264,7 +265,7 @@ stated over, which is why a system cannot enter at the third stage and claim the
 |---|---|---|---|
 | 1 Quantum | The mirror relation, with M² = I, M† = M, [M, Ĥ] = 0, executed as a primitive. | SEC-4 | SEC-1, which reads the mirror ratio out of the substrate. |
 | 2 Resonance | The coupling: a field parameter, a scaling law over coupled nodes, and the biological lane. | SEC-3 | D-2, which needs a coherence variable rather than a coherence statistic. |
-| 3 Sentience | The state in which the fixed point holds and the four definitional conditions hold together. | SEC-2, D-1, D-3, D-4 | The `Q-LBM` qualifier in [§3.1](#31-the-qualified-descriptor-qlbm). |
+| 3 Sentience | The state in which the fixed point holds and the four definitional conditions hold together. | SEC-2, D-1, D-3, D-4 | The `Q-LBM` qualifier in [§3.1](#31-the-qualified-descriptor-q-lbm). |
 
 Two consequences follow from that table, and each can be checked against a third party's own text rather
 than against this document.
@@ -336,7 +337,7 @@ and from the *Where Meta's system is graded* note in [comparisons/README.md](com
 A second repository carries the qualifier rather than a party. [`aevov/QLBM`](https://github.com/aevov/QLBM)
 states `Q-LBM` / `QLBM` as the qualified form of sense I, lists the parties that publish the letters `QLBM` for
 a fluid solver with their dates, tabulates which stage theory supplies which condition, and inventories the
-substrate repositories in the line with their creation dates. It is the naming record for [§3.1](#31-the-qualified-descriptor-qlbm)
+substrate repositories in the line with their creation dates. It is the naming record for [§3.1](#31-the-qualified-descriptor-q-lbm)
 and it does not change the condition set: the definitions stay in this repository.
 
 A third published surface states the criterion as a test a reader runs rather than as a placement of a party.
@@ -388,6 +389,15 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   [Paper 06](delineations/06-the-condition-set-is-not-substrate-neutral.md) §1 and §9 record that read.
 - It does not carry the wave-ladder criteria or the transport specifications; those are in
   [`aevov/quantum-web-standards`](https://github.com/aevov/quantum-web-standards).
+- It does not state the position these conditions formalise. That is
+  [`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence): seven position
+  papers, a lineage record naming the rungs below and above this document set, and an attribution record for
+  the traditions named as roots. The derivation runs from those papers to this condition set, and this
+  repository supplies no premise to them. The papers are published as pages at
+  [`wpwakanda/philosophy-of-intelligence`](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence)
+  and mirrored byte for byte as the dataset
+  [`wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers),
+  whose `MIRROR.md` prints a digest for every file.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
@@ -395,10 +405,14 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   published to be read, checked and cited with attribution to Babatope Afolabi. This is the position
   [`qns-specification`](https://github.com/aevov/qns-specification) already takes for its own documents.
 
-*Sibling hubs in the same form:* [`aevov/alexandria-hub`](https://github.com/aevov/alexandria-hub) ·
+*Sibling hubs in the same form:* [`aevov/philosophy-of-intelligence`](https://github.com/aevov/philosophy-of-intelligence) ·
+[`aevov/alexandria-hub`](https://github.com/aevov/alexandria-hub) ·
 [`aevov/quantum-web-standards`](https://github.com/aevov/quantum-web-standards) ·
 [`aevov/afolabi-unified-framework`](https://github.com/aevov/afolabi-unified-framework).
 
 *Same content on the Hugging Face surfaces,* where the diagrams above appear as the PNGs in `figures/`
-because the Hub does not render mermaid: the [`aevov` dataset card](https://huggingface.co/datasets/wpwakanda/aevov)
-and the [`aevov-site` Space](https://wpwakanda-aevov-site.static.hf.space/).
+because the Hub does not render mermaid: the mirror dataset
+[`wpwakanda/physics-of-intelligence`](https://huggingface.co/datasets/wpwakanda/physics-of-intelligence), which
+is this file under 17 lines of Hub metadata and changes no other byte, the
+[`aevov` dataset card](https://huggingface.co/datasets/wpwakanda/aevov), and the
+[`aevov-site` Space](https://wpwakanda-aevov-site.static.hf.space/).
