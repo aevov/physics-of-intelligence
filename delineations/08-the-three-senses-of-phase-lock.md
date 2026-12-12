@@ -218,4 +218,4 @@ cited instead of the publisher pages; `pubs.aip.org` and `onlinelibrary.wiley.co
 
 Next: [07 — The pathway to the universal lattice](07-the-pathway-to-the-universal-lattice.md) for what has to
 change in this estate's own surfaces before a placement above Wave 2 is checkable by a reader. Back to
-[README §3.1](../README.md#31-the-qualified-descriptor-qlbm) for the descriptor this condition is the `Q-` of.
+[README §3.1](../README.md#31-the-qualified-descriptor-q-lbm) for the descriptor this condition is the `Q-` of.
