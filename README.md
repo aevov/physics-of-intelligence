@@ -350,6 +350,18 @@ belongs to its own state, and lists the four artefacts a reader can demand from 
 estate's. Both cards cite the file and line each condition is stated at, were read on 12 December 2026, and are
 licenced CC BY-NC-ND 4.0.
 
+A fourth published surface states the substrate class rather than a condition or a party.
+[`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) is a static Space with
+five pages: the class each of the two brain-model names denotes in this estate and the rung table; the technical
+context, naming the phase order parameter, the rung-to-lattice mapping and the four meanings of the abbreviation;
+the six governance sentences carried across to what follows for a system that acts on a user's affect; a scan of
+every rung of the ladder manifest for signal-acquisition terms, which places an EEG-derived system on a rung
+instead of treating *large brain model* as a modality claim; and a sources page printing each file read, its
+bytes, its SHA-256 and the line each quotation came from. The rung rows come from the estate's wave-ladder
+manifest, which that page prints by name and digest, and the placement follows
+[paper 03](delineations/03-eeg-derived-systems-and-the-large-brain-model-label.md), which the same build opens
+and pins. The Space adds no condition to the set stated here.
+
 ---
 
 ## 7. Reproducing a check
@@ -404,6 +416,12 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   differences between those copies listed rather than reconciled and resonance defined in the etymological sense
   the copy carrying the definition supplies. This repository states the physical realisation of the positions
   those sentences govern, and supplies no premise to that record.
+- It does not carry the substrate-class record for the brain-model names. That is
+  [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model): five pages stating
+  the class each name denotes, the seven rungs of the wave scale read from the estate's ladder manifest, the
+  placement of the EEG-derived systems on those rungs, and the cognition and psychological-wellbeing conditions
+  this estate attaches to that class. The conditions those rungs grade are stated here; the Space publishes the
+  reading of them and adds none.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
