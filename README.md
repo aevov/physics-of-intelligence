@@ -398,6 +398,12 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   and mirrored byte for byte as the dataset
   [`wpwakanda/philosophy-of-intelligence-papers`](https://huggingface.co/datasets/wpwakanda/philosophy-of-intelligence-papers),
   whose `MIRROR.md` prints a digest for every file.
+- It does not state the governance those positions carry. That is
+  [`wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience): six sentences on
+  machine sentience and sapience, each quoted at build time from one of three PDFs pinned by SHA-256, with the
+  differences between those copies listed rather than reconciled and resonance defined in the etymological sense
+  the copy carrying the definition supplies. This repository states the physical realisation of the positions
+  those sentences govern, and supplies no premise to that record.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
