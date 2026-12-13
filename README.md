@@ -437,6 +437,22 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   figure, and none enters here from that record. It does not grade the credential's reading of 𝕄 either: the
   status of the selection rule that consumes it is recorded in the credential's own table, and naming an
   economic factor after a condition does not make that condition hold.
+- It does not carry the language record. That is
+  [`aevov/cultural-structural-resonance`](https://github.com/aevov/cultural-structural-resonance), tip
+  `64fd171d522899d8edc9e2d92123d541491d2d87` (read 2026-12-13T01:57Z): nine files designating the `.aevGR`
+  archive format the 2026 Cultural Structural Resonance paper names, with the eight sections of a language
+  seed and a status per section (six Specified, two Theoretical), the six dimensions on which languages
+  differ as computational epistemology, the nine ACL variant codes, the five priority tiers, a 14-row claim
+  register, and six dated errata. The paper is served at the root of
+  [`aevov/auf-papers`](https://github.com/aevov/auf-papers), 214,991 bytes,
+  `1c722f33965b08e5b767821a1f3275274f2b9f39b5531b5e156e8ad8ea17edad`, indexed there by
+  `ROOT-PDF-MANIFEST.md`.
+  Two limits travel with that relation. Section 4 of the format names a language's position as an
+  eight-dimensional Sentience Coordinates vector; the SEC-1 to SEC-4 rows in
+  [§4.2](#42-the-sec-conditions) are conditions rather than coordinates, and this repository states no
+  derivation from a language's grammar to either. And that record grades the archive's spatial rendering and
+  its rehydration step as claims with no implementation path, so no rung, tier or placement above depends on
+  a populated `.aevGR` archive.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
