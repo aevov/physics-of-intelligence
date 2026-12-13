@@ -422,6 +422,21 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   placement of the EEG-derived systems on those rungs, and the cognition and psychological-wellbeing conditions
   this estate attaches to that class. The conditions those rungs grade are stated here; the Space publishes the
   reading of them and adds none.
+- It does not carry the settlement record that turns a measured 𝕄 into an entitlement. That is
+  [`aevov/aevcoin`](https://github.com/aevov/aevcoin), the designated AevCoin record (ticker AEV,
+  Proof-of-Coherence, a 21,000,000 cap at 6 decimals), which publishes its mint rule as
+  `AEV_minted = base_rate × 𝕄_contribution × complexity_factor × duration` at
+  [`src/facts.json:357`](https://github.com/aevov/aevcoin/blob/b92659903ad45ac8970afb9da376ca416bd764c7/src/facts.json#L357)
+  and lists five reputation classes as bands of a quantity running from below 0.20 to 1.00. The 𝕄 in that
+  name is the quantity SEC-1 states. Its source record glosses it as the Mirror Constant contribution
+  measured during a manifestation event at
+  [`RESONANT_ECONOMY.md:40`](https://github.com/aevov/afolabi-unified-framework/blob/75717b82129eb8b2cf001bd4e25f65b9bec43951/RESONANT_ECONOMY.md#L40),
+  with the same quantity used as a factor in the integral at line 36 and in the mint rule at line 77 of that
+  file. Two limits travel with the relation. This repository states what 𝕄 is and the condition under which
+  it is a property of the machine rather than a reported number; it publishes no supply, schedule or price
+  figure, and none enters here from that record. It does not grade the credential's reading of 𝕄 either: the
+  status of the selection rule that consumes it is recorded in the credential's own table, and naming an
+  economic factor after a condition does not make that condition hold.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
