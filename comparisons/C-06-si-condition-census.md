@@ -291,16 +291,16 @@ COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-1 verdict=prese
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-2 verdict=present stems=chern:3,fixed point:3,topological:1 bound="A topological fixed point"
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-3 verdict=present stems=eeg:0,biological rhythm:3,neural oscillat:0,fmri:0,meg:0 bound="The biological coupling lane is active"
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-4 verdict=present stems=hardware primitive:3,quantum hardware:0,qpu:0,annealer:0,ascend:0 bound="The mirror relation is executed as a hardware primitive"
-ART party=aevov estate class=own record artefact=opensi DESIGNATION.md route=https://github.com/aevov/opensi/blob/3adacfcb55ccd358f9ca4c4e50e86b6d6b42d53b/DESIGNATION.md file=../opensi-repo/DESIGNATION.md read=2026-12-14 bytes=3901 lines=59 sha256-16=8c131ce544d0ce36
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-1 verdict=present stems=substrate:2,lattice:0,isomorphic:0,mesh:0,topolog:0 bound="A substrate is in the Open SI class on the conditions published at"
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-2 verdict=none stems=coheren:0,kuramoto:0,phase-lock:0,phase lock:0,synchron:0,order parameter:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-3 verdict=none stems=dissipat:0,metabolic:0,free energy:0,energy:0,boundary:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-4 verdict=none stems=entropy:0,thermal:0,temperature:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-1 verdict=none stems=mirror ratio:0,quantum mirror:0,mirror operat:0,mirror:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-2 verdict=none stems=chern:0,fixed point:0,topological:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-3 verdict=none stems=eeg:0,biological rhythm:0,neural oscillat:0,fmri:0,meg:0
-COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-4 verdict=none stems=hardware primitive:0,quantum hardware:0,qpu:0,annealer:0,ascend:0
-SUMMARY artefacts=25 parties=20 cells=200 none=134 present=62 stated=4
+ART party=aevov estate class=own record artefact=opensi DESIGNATION.md route=https://github.com/aevov/opensi/blob/f8ed231ecd85b8777511ea0074e4e84b12a1f07f/DESIGNATION.md file=../opensi-repo/DESIGNATION.md read=2026-12-14 bytes=8517 lines=117 sha256-16=fe8cacf1afc6ae02
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-1 verdict=present stems=substrate:9,lattice:2,isomorphic:0,mesh:2,topolog:3 bound="A substrate is in the Open SI class on the conditions published at"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-2 verdict=present stems=coheren:1,kuramoto:0,phase-lock:0,phase lock:0,synchron:0,order parameter:0 bound="substrate whose geometry, coherence variable"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-3 verdict=present stems=dissipat:0,metabolic:0,free energy:0,energy:1,boundary:0 bound="coherence variable, energy budget, entropy"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-4 verdict=present stems=entropy:1,thermal:1,temperature:0 bound="energy budget, entropy and thermal load"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-1 verdict=present stems=mirror ratio:0,quantum mirror:0,mirror operat:0,mirror:1 bound="read as a mirror relation at substrate level"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-2 verdict=present stems=chern:1,fixed point:1,topological:1 bound="a topological fixed point"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-3 verdict=present stems=eeg:1,biological rhythm:0,neural oscillat:0,fmri:1,meg:0 bound="`eeg` and `fmri` in lists of recording modalities"
+COND party=aevov estate artefact=opensi DESIGNATION.md cond=SEC-4 verdict=present stems=hardware primitive:1,quantum hardware:0,qpu:0,annealer:0,ascend:1 bound="a biological coupling lane and a hardware primitive"
+SUMMARY artefacts=25 parties=20 cells=200 none=127 present=69 stated=4
 ```
 
 ## 4. The result
@@ -386,11 +386,20 @@ rather than improving on it. The estate has published no measured mirror ratio, 
 biological coupling lane and no hardware execution of the operator at the time of writing, and
 `CONDITIONS.md:78-112` states which of its claims are definitions, which are derivations and which are measured.
 
-`opensi DESIGNATION.md` carries 1 `present` cell, C-1, and 7 `none` cells. The designation names the class and
-points at the conditions rather than restating them: "A substrate is in the Open SI class on the conditions
-published at" the Thermic record. So the estate's affirmative evidence in this census is one document away from
-its designation document, and any surface that publishes the census figure has to say which file it came from.
-The two rows are separated in §3 by `class=own record` for exactly that reason.
+`opensi DESIGNATION.md` carries 8 `present` cells and no `none` cell: C-1 to C-4 and SEC-1 to SEC-4. Each bound
+quotes the sentence in that file stating the requirement the stem matched, and the verdict is `present` rather
+than `stated` because the designation names the conditions as what a class has to satisfy. It does not describe a
+substrate that satisfies them, and no cell in that file is offered as evidence that one does. Two of the counts
+there are the file's own mention of this census: `chern` and `ascend` appear in the sentence reporting which
+third-party cells came from an author surname and from a chip name, which is the term naming a reading rather
+than a substrate. The two estate rows are separated in §3 by `class=own record` for the reason that survives this
+change: the affirmative evidence in this census sits in `CONDITIONS.md`, one document away from the designation,
+and a surface that publishes a census figure has to say which file it read.
+
+Corrected 2026-12-14. That row read 1 `present` cell, C-1, and 7 `none` cells when this dossier was first
+published, against `DESIGNATION.md` at `f37e0e05`. It moved because the designation took the section that
+publishes these figures, so the estate's own text changed rather than a party's, and the paragraph above is
+restated with the earlier reading kept in this line.
 
 ## 7. Dates, and the next re-read
 
@@ -401,7 +410,7 @@ The two rows are separated in §3 by `class=own record` for exactly that reason.
 | Brain model release (Meta UBM) | Repository creation 2026-12-09T09:17:43Z | 2026-12-11, re-read here | 2027-03 |
 | Commercial and anti-scale pages (Dcode.AI, BioSerenity, NeuroStorm, TypeSafe AI, Sophontic) | Their own printed dates, recorded in C-01 §2, C-03 §2 and C-05 §2 | 2026-12-11, re-read here | 2027-03 |
 | Lattice Boltzmann records (arXiv:2611.07137, comp-gas/9303001) | 2026 and 1993 postings | 2026-12-11, re-read here | 2027-06 |
-| Estate reference rows | `CONDITIONS.md` written 2026-12-13 at `4b1de42b`, `DESIGNATION.md` written at `f37e0e05`, cited at the record tip `3adacfc` | 2026-12-14 | With the next placement run |
+| Estate reference rows | `CONDITIONS.md` written 2026-12-13 at `4b1de42b`, `DESIGNATION.md` read at `f8ed231e`, the commit that last wrote that file | 2026-12-14 | With the next placement run |
 
 ## 8. Reproducing the read
 
