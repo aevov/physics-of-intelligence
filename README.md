@@ -453,6 +453,33 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   derivation from a language's grammar to either. And that record grades the archive's spatial rendering and
   its rehydration step as claims with no implementation path, so no rung, tier or placement above depends on
   a populated `.aevGR` archive.
+- It does not carry the platform designation record. That is
+  [`aevov/opensi`](https://github.com/aevov/opensi), tip `ec442ce2111a04d607ee997af6a224718d6d098e`
+  (read 2026-12-14T08:24Z), whose designation text is
+  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md):
+  3,901 bytes, `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same byte count and
+  digest the raw route served at that read. The designation is rendered as pages at
+  [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi), served from
+  [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
+  [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
+  stamp. The second prints the eight conditions of the class with the status
+  [`aevov/thermics`](https://github.com/aevov/thermics) states for each at the pin `4b1de42b0f25` that page
+  carries, including the rows that record states it has not graded. The relation to this document set is a
+  naming relation and it runs one way: Open SI names the substrate class these delineations describe, and the
+  conditions that decide membership in that class are the ones stated in [§4](#4-the-conditions). The
+  conditions record above takes its C-1 to C-4 rows from this file's D-1 to D-4, read from
+  [`delineations/02`](delineations/02-lbm-qualification-conditions.md) at 32-64, with SEC-1 to SEC-4 from the
+  same file at 74-78, pinned there at `db933137ec8c7bcef2eb5b6655829feade625b30`, which was this repository's
+  tip at the stamp above. The class is therefore stated as physical requirements a substrate either satisfies
+  or does not, and not as a marketing label. Two limits travel with the relation. That naming
+  adds no condition to the set stated here and takes no grade from this repository: the conditions and their
+  tests stay here, and the class name stays there. And the designation publishes a definition carrying a status on
+  every row rather than an enforceable exclusion over the words "SI" or "Open SI", so general, commercial and
+  political use of those words by others is not contested there; the estate's holder register lists the other
+  holders of the same string with the date each was read, and this estate holds none of the conventional domain
+  labels for the name, routing it through Quantum Name Service, specified in
+  [`aevov/qns-specification`](https://github.com/aevov/qns-specification), which a conventional browser does
+  not resolve without the estate's extension or native browser.
 - Statements about third-party systems are readings of their own published material, with the read date
   named, and are assessments against this framework's definition. They are not claims about undisclosed
   internals, and they are not claims about the quality of the systems described.
