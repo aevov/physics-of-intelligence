@@ -321,7 +321,9 @@ account. October 2024 dates the mesh and the cryptography, not the condition set
 systems: [C-01](comparisons/C-01-dcode-ai.md) Dcode.AI, [C-02](comparisons/C-02-eeg-foundation-models.md)
 the seven EEG foundation models, [C-03](comparisons/C-03-clinical-and-commercial-users.md) the clinical and
 commercial users, [C-04](comparisons/C-04-lattice-boltzmann-collision.md) the Lattice-Boltzmann collision,
-and [C-05](comparisons/C-05-parties-not-in-this-class.md) three parties recorded as negative reads. The
+and [C-05](comparisons/C-05-parties-not-in-this-class.md) three parties recorded as negative reads, and
+[C-06](comparisons/C-06-si-condition-census.md) the eight conditions counted over the artefacts each party
+publishes about its own system, which is the dossier that carries the machine-readable census rows. The
 grading instrument and the wave-ceiling rule are stated once, in that folder's README, so every dossier is
 comparable to every other.
 

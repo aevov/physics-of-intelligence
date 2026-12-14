@@ -122,6 +122,13 @@ re-read scheduled below.
 | [C-03](C-03-clinical-and-commercial-users.md) | BioSerenity, NeuroStorm, the ICML 2025 capability audit | "Large Brain Model", "LBM" | Term in active commercial and hobbyist use for decoders. | 2026-12-11 |
 | [C-04](C-04-lattice-boltzmann-collision.md) | The computational-fluid-dynamics community | `LBM` for Lattice Boltzmann Method, 1,904 arXiv metadata records vs 3 for sense I | Sense II: a different abbreviation collision, with a different remedy. Not graded against the instrument. | 2026-12-11 |
 | [C-05](C-05-parties-not-in-this-class.md) | Sophontic, TypeSafe AI's Jev, Meta | none of them use the term | Recorded as negative reads, with what each actually says. | 2026-12-11 |
+| [C-06](C-06-si-condition-census.md) | Six frontier-lab reports, plus the parties of C-01 to C-05 and two lattice Boltzmann records | none applies the condition vocabulary to its own system | 0 of the graded third-party artefacts state C-1 to C-4 or SEC-1 to SEC-4 as a property of the system described; every nonzero cell carries a quotation of what the term is doing instead. | 2026-12-14 |
+
+C-06 has a different shape from C-01 to C-05. It grades one condition set across many parties rather than one
+party across the ten questions, and it is the only dossier whose rows are machine-generated: §3 of that file is
+written by `scratch/tools/c06-census.py` from the cached bytes, `check` refuses a published row that disagrees
+with the file it cites, and `selftest` requires eleven injected edits to be refused. The four dates above are
+recorded for it in the same form as the other dossiers.
 
 ## Where Meta's system is graded
 
