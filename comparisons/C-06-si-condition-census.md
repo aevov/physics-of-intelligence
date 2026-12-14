@@ -291,7 +291,7 @@ COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-1 verdict=prese
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-2 verdict=present stems=chern:3,fixed point:3,topological:1 bound="A topological fixed point"
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-3 verdict=present stems=eeg:0,biological rhythm:3,neural oscillat:0,fmri:0,meg:0 bound="The biological coupling lane is active"
 COND party=aevov estate artefact=thermics CONDITIONS.md cond=SEC-4 verdict=present stems=hardware primitive:3,quantum hardware:0,qpu:0,annealer:0,ascend:0 bound="The mirror relation is executed as a hardware primitive"
-ART party=aevov estate class=own record artefact=opensi DESIGNATION.md route=https://github.com/aevov/opensi/blob/f8ed231ecd85b8777511ea0074e4e84b12a1f07f/DESIGNATION.md file=../opensi-repo/DESIGNATION.md read=2026-12-14 bytes=8517 lines=117 sha256-16=fe8cacf1afc6ae02
+ART party=aevov estate class=own record artefact=opensi DESIGNATION.md route=https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md file=../opensi-repo/DESIGNATION.md read=2026-12-14 bytes=8681 lines=120 sha256-16=4729526054c47d4c
 COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-1 verdict=present stems=substrate:9,lattice:2,isomorphic:0,mesh:2,topolog:3 bound="A substrate is in the Open SI class on the conditions published at"
 COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-2 verdict=present stems=coheren:1,kuramoto:0,phase-lock:0,phase lock:0,synchron:0,order parameter:0 bound="substrate whose geometry, coherence variable"
 COND party=aevov estate artefact=opensi DESIGNATION.md cond=C-3 verdict=present stems=dissipat:0,metabolic:0,free energy:0,energy:1,boundary:0 bound="coherence variable, energy budget, entropy"
@@ -410,7 +410,7 @@ restated with the earlier reading kept in this line.
 | Brain model release (Meta UBM) | Repository creation 2026-12-09T09:17:43Z | 2026-12-11, re-read here | 2027-03 |
 | Commercial and anti-scale pages (Dcode.AI, BioSerenity, NeuroStorm, TypeSafe AI, Sophontic) | Their own printed dates, recorded in C-01 §2, C-03 §2 and C-05 §2 | 2026-12-11, re-read here | 2027-03 |
 | Lattice Boltzmann records (arXiv:2611.07137, comp-gas/9303001) | 2026 and 1993 postings | 2026-12-11, re-read here | 2027-06 |
-| Estate reference rows | `CONDITIONS.md` written 2026-12-13 at `4b1de42b`, `DESIGNATION.md` read at `f8ed231e`, the commit that last wrote that file | 2026-12-14 | With the next placement run |
+| Estate reference rows | `CONDITIONS.md` written 2026-12-13 at `4b1de42b`, `DESIGNATION.md` read at `aa7a1563`, the commit that last wrote that file | 2026-12-14 | With the next placement run |
 
 ## 8. Reproducing the read
 
