@@ -457,9 +457,10 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   a populated `.aevGR` archive.
 - It does not carry the platform designation record. That is
   [`aevov/opensi`](https://github.com/aevov/opensi), read at commit
-  `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T13:49Z, which is that record's tip at the stamp. The designation
-  text at that commit is
-  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md):
+  `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T13:49Z, which was that record's tip at the stamp. Each file
+  route below names the commit that last wrote that file, so a commit touching some other file of that record moves no
+  pin here. The designation text is
+  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/aa7a1563f2d8d1ef77b25a49697bbaef4a5813d5/DESIGNATION.md):
   8,681 bytes, `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, the same byte count and
   digest the raw route served at that read. The designation is rendered as pages at
   [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi), served from
