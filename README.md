@@ -457,16 +457,15 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   a populated `.aevGR` archive.
 - It does not carry the platform designation record. That is
   [`aevov/opensi`](https://github.com/aevov/opensi), read at commit
-  `ec442ce2111a04d607ee997af6a224718d6d098e` on 2026-12-14T08:24Z, which was that record's tip at the stamp and
-  is two commits behind `69dc80db0cd332120df2de28b44ccd725f7ae02e` read 2026-12-14T09:54Z. The designation text is
-  byte-identical at both commits and is
-  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md):
-  3,901 bytes, `8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same byte count and
+  `eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0` on 2026-12-14T13:49Z, which is that record's tip at the stamp. The designation
+  text at that commit is
+  [`DESIGNATION.md`](https://github.com/aevov/opensi/blob/eae45ce2b75a46f43a33ccff64ab970f6dd1e1d0/DESIGNATION.md):
+  8,681 bytes, `4729526054c47d4c81049bf98a242c8a1951a60fdf3ca863ce7be3954190a7d7`, the same byte count and
   digest the raw route served at that read. The designation is rendered as pages at
   [`spaces/wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi), served from
   [`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
-  [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the same
-  stamp. The second prints the eight conditions of the class with the status
+  [`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both read HTTP 200 at the
+  2026-12-14T08:24Z stamp. The second prints the eight conditions of the class with the status
   [`aevov/thermics`](https://github.com/aevov/thermics) states for each at the pin `4b1de42b0f25` that page
   carries, including the rows that record states it has not graded. The relation to this document set is a
   naming relation and it runs one way: Open SI names the substrate class these delineations describe, and the
@@ -474,7 +473,7 @@ pdftotext ubm.pdf ubm.txt && grep -in "phase-lock" ubm.txt    # prints 1 line, t
   conditions record above takes its C-1 to C-4 rows from this file's D-1 to D-4, read from
   [`delineations/02`](delineations/02-lbm-qualification-conditions.md) at 32-64, with SEC-1 to SEC-4 from the
   same file at 74-78, pinned there at `db933137ec8c7bcef2eb5b6655829feade625b30`, which was this repository's
-  tip at the stamp above. The class is therefore stated as physical requirements a substrate either satisfies
+  tip when that delineations read was taken. The class is therefore stated as physical requirements a substrate either satisfies
   or does not, and not as a marketing label. Two limits travel with the relation. That naming
   adds no condition to the set stated here and takes no grade from this repository: the conditions and their
   tests stay here, and the class name stays there. And the designation publishes a definition carrying a status on
